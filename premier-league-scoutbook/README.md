@@ -5,6 +5,8 @@
 
 An interactive Excel dashboard for scouting Premier League players using real 2025/26 season data from FBref. Includes dynamic player comparison, multi-condition filtering by position/club/age, and auto-ranking performance tables — built entirely with dynamic array formulas, no VBA or macros.
 
+[Download the Excel file](https://github.com/beckleyjrr/excel-portfolio-projects/blob/main/premier-league-scoutbook/Premier%20league%20scoutbook%20(1).xlsx)
+
 ## Dashboard Preview
 
 <img width="1920" height="1049" alt="Screenshot 2026-07-09 155643" src="https://github.com/user-attachments/assets/8edd51fd-43cd-457a-af9b-70cb3ae616d2" />
